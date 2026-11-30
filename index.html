@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>법무냥이·리트냥이·변시냥이 AI 컨닝 익명 신고</title>
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#fbf7f1;--card:#ffffff;--text:#2b2623;--muted:#6f655e;--accent:#e8743b;--accent-text:#ffffff;--line:#eadfd2;--soft:#fff0e3;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#181514;--card:#231f1d;--text:#f3ece6;--muted:#b3a79e;--accent:#f08a54;--accent-text:#1b1210;--line:#3a332f;--soft:#2e2420}
+}
+:root[data-theme="dark"]{--bg:#181514;--card:#231f1d;--text:#f3ece6;--muted:#b3a79e;--accent:#f08a54;--accent-text:#1b1210;--line:#3a332f;--soft:#2e2420}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.7}
+.wrap{max-width:720px;margin:0 auto;padding:20px 18px 48px}
+.hero{text-align:center;padding:40px 0 24px}
+.cat{font-size:56px;line-height:1}
+h1{font-size:clamp(24px,6vw,34px);margin:14px 0 6px;line-height:1.3}
+.sub{color:var(--muted);margin:0 auto;max-width:480px}
+.btn{display:inline-block;background:var(--accent);color:var(--accent-text);border:0;border-radius:999px;padding:14px 28px;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line);font-weight:600;font-size:15px;padding:10px 20px}
+.cta{margin:26px 0 8px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px;margin:16px 0}
+.card h2{font-size:18px;margin:0 0 10px}
+ul,ol{margin:0;padding-left:20px}
+li{margin:4px 0}
+.badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:6px}
+.badge{background:var(--soft);border-radius:14px;padding:12px 14px;font-size:14px}
+.badge b{display:block;font-size:15px;margin-bottom:2px}
+.notice{background:var(--soft);border-radius:14px;padding:14px 16px;font-size:14px;color:var(--muted)}
+#frameBox{display:none;margin-top:14px}
+#frameBox iframe{width:100%;height:80vh;min-height:520px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="cat">🐾</div>
+    <h1>법무냥이 · 리트냥이 · 변시냥이<br>AI 컨닝 익명 신고</h1>
+    <p class="sub">만든사람 : 네이버 블로거 강다인 변호사 준비생</p>
+    <div class="cta">
+      <a class="btn" id="openForm" href="#" target="_blank" rel="noopener">제보하러 가기</a>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>🔒 익명으로 지켜져요</h2>
+    <div class="badges">
+      <div class="badge"><b>이름·연락처 불필요</b>필수 항목은 제보 내용뿐이에요.</div>
+      <div class="badge"><b>이메일 수집 안 함</b>응답자 이메일을 받지 않아요.</div>
+      <div class="badge"><b>제보자 정보 비공개</b>내용 확인 목적으로만 사용해요.</div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>📮 제보는 이렇게 처리돼요</h2>
+    <ol>
+      <li>양식에 내용을 작성해 제출해요.</li>
+      <li>운영진이 내용을 확인하고 사실관계를 검토해요.</li>
+      <li>필요하면 관련 기관 안내 또는 후속 조치를 논의해요.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2>✍️ 작성할 때 팁</h2>
+    <ul>
+      <li>언제·어디서·누가·무엇을 했는지 구체적으로 적어 주세요.</li>
+      <li>허위 사실이나 추측만으로 신고하지 말아 주세요.</li>
+    </ul>
+  </section>
+
+  <p class="notice">📧 이메일 제보 : <a href="mailto:ninobrad@naver.com" style="color:inherit;font-weight:700">ninobrad@naver.com</a></p>
+
+  <footer>🐱 법무냥이 · 리트냥이 · 변시냥이 운영진</footer>
+</div>
+
+<script>
+var FORM_URL = "https://docs.google.com/forms/d/11C5RAnxQlmpTn4OkSggm8bhiFbc0wX7l3AnnMnUiJEo/viewform";
+document.getElementById("openForm").href = FORM_URL;
+</script>
+</body>
+</html>
